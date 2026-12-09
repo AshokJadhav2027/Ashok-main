@@ -1,80 +1,47 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=blur&height=300&color=gradient&section=header&reversal=false&text=Ashok+Jadhav&textBg=false&fontColor=58a6ff&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&desc=Cloud+Engineer+%7C+Infrastructure+Engineer&descSize=20&descAlign=50&descAlignY=60" />
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Container+Orchestration+%7C+Kubernetes;CI%2FCD+%7C+Jenkins+%7C+DevOps;Observability+%7C+Prometheus+%7C+Grafana;Infrastructure+as+Code+%7C+Terraform)](https://git.io/typing-svg)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1b3e,100:1e3a8a&height=200&section=header&text=Ashok%20Jadhav&fontSize=52&fontColor=3b9eff&fontAlignY=40&desc=Cloud%20Engineer%20%7C%20AWS%20%7C%20DevOps&descSize=20&descAlignY=65&descColor=3b9eff" width="100%" />
 
 </div>
-
-<br/>
 
 ## `$ whoami`
 
 ```yaml
 name     : Ashok Jadhav
-location : Pune, Maharashtra, India 🇮🇳
-degree   : Bachelor — Computer Science
-           BCA — Computer Application
-focus    :
+location : Pune, Maharashtra, India
+role     : Junior Cloud Engineer @ Cravita Technology
+degree   : BCA - Dr. Babasaheb Ambedkar Marathwada University
+learning : Diploma in Japanese (SPPU)
+languages: English, Japanese, Marathi, Hindi
+focus:
   - Cloud Infrastructure & AWS
-  - Container Orchestration (Kubernetes / EKS)
-  - CI/CD Pipelines & DevSecOps
-  - Monitoring, Observability & IaC
+  - Networking
+  - DevOps & CI/CD
 building :
-  - EKS cluster on AWS with Terraform
-  - Jenkins + SonarQube + CI/CD pipeline
+  - <what you're working on right now>
 ```
 
----
+## `$ cat skills.txt`
 
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Infrastructure & Cloud**
-
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-
-**CI/CD & DevSecOps**
-
-![Jenkins](https://img.shields.io/badge/Jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-black?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD)
-![Trivy](https://img.shields.io/badge/Trivy-%231904DA.svg?style=for-the-badge&logo=aquasecurity&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-
-**Monitoring & Observability**
-
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white)
-![Datadog](https://img.shields.io/badge/Datadog-%23632CA6.svg?style=for-the-badge&logo=datadog&logoColor=white)
-
-**Languages & Tools**
-
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 
-</div>
+## `$ ls projects/`
 
----
+- **project-one** - short description of what it does
+- **project-two** - short description of what it does
 
+## `$ contact --all`
 
-
-## 🤝 Connect
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-AshokJadhav2027-181717?style=for-the-badge&logo=github)](https://github.com/AshokJadhav2027)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashok-jadhav-50b42a257/)
-
-</div>
-
-<br/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-AshokJadhav-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashok-jadhav-50b42a257/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](ashokjadhav6564@gmail.com)
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,50:1a1a2e,100:0d1117&height=120&section=footer" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0d1b3e&height=100&section=footer" width="100%" />
+
 </div>
