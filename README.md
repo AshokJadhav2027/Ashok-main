@@ -2,6 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1b3e,100:1e3a8a&height=200&section=header&text=Ashok%20Jadhav&fontSize=52&fontColor=3b9eff&fontAlignY=40&desc=Cloud%20Engineer%20%7C%20AWS%20%7C%20DevOps&descSize=20&descAlignY=65&descColor=3b9eff" width="100%" />
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Container+Orchestration+%7C+Kubernetes;CI%2FCD+%7C+Jenkins+%7C+DevOps;Observability+%7C+Prometheus+%7C+Grafana;Infrastructure+as+Code+%7C+Terraform)](https://git.io/typing-svg)
+
 </div>
 
 ## `$ whoami`
