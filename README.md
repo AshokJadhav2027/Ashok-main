@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=260&section=header&text=Aditya%20Shrivastav&fontSize=55&fontColor=58a6ff&animation=fadeIn&fontAlignY=42&desc=DevOps%20Engineer%20%7C%20Cloud%20Infrastructure%20%7C%20AWS&descAlignY=62&descColor=8b949e&descSize=20" />
+<img src="https://capsule-render.vercel.app/api?type=blur&height=300&color=gradient&section=header&reversal=false&text=Ashok+Jadhav&textBg=false&fontColor=58a6ff&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&desc=Cloud+Engineer+%7C+Infrastructure+Engineer&descSize=20&descAlign=50&descAlignY=60" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=480&lines=Infrastructure+as+Code+%7C+Terraform;Container+Orchestration+%7C+Kubernetes;CI%2FCD+%7C+Jenkins+%7C+DevSecOps;Observability+%7C+Prometheus+%7C+Grafana)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Container+Orchestration+%7C+Kubernetes;CI%2FCD+%7C+Jenkins+%7C+DevOps;Observability+%7C+Prometheus+%7C+Grafana;Infrastructure+as+Code+%7C+Terraform)](https://git.io/typing-svg)
 
 </div>
 
