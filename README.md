@@ -36,7 +36,7 @@ building :
 
 - **project-one** - Terraform Multi-Tier AWS Infrastructure
 
-- **project-two** - short description of what it does
+- **project-two** - Monitoring-and-Auto-Remediation-System
 
 ## `$ contact --all`
 
