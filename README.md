@@ -11,10 +11,10 @@
 ## `$ whoami`
 
 ```yaml
-name     : Aditya Shrivastav
+name     : Ashok Jadhav
 location : Pune, Maharashtra, India 🇮🇳
-degree   : Diploma — Computer Science
-           B.Tech — Information Technology
+degree   : Bachelor — Computer Science
+           BCA — Computer Application
 focus    :
   - Cloud Infrastructure & AWS
   - Container Orchestration (Kubernetes / EKS)
@@ -22,7 +22,7 @@ focus    :
   - Monitoring, Observability & IaC
 building :
   - EKS cluster on AWS with Terraform
-  - Jenkins + SonarQube + Trivy pipeline
+  - Jenkins + SonarQube + CI/CD pipeline
 ```
 
 ---
@@ -68,8 +68,8 @@ building :
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-addy1002-181717?style=for-the-badge&logo=github)](https://github.com/addy1002)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aditya-shrivastav-798589286)
+[![GitHub](https://img.shields.io/badge/GitHub-addy1002-181717?style=for-the-badge&logo=github)](https://github.com/AshokJadhav2027)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashok-jadhav-50b42a257/)
 
 </div>
 
