@@ -68,7 +68,7 @@ building :
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-addy1002-181717?style=for-the-badge&logo=github)](https://github.com/AshokJadhav2027)
+[![GitHub](https://img.shields.io/badge/GitHub-AshokJadhav2027-181717?style=for-the-badge&logo=github)](https://github.com/AshokJadhav2027)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashok-jadhav-50b42a257/)
 
 </div>
