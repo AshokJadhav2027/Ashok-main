@@ -34,7 +34,8 @@ building :
 
 ## `$ ls projects/`
 
-- **project-one** - short description of what it does
+- **project-one** - Terraform Multi-Tier AWS Infrastructure
+
 - **project-two** - short description of what it does
 
 ## `$ contact --all`
