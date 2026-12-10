@@ -20,7 +20,7 @@ focus:
   - Networking
   - DevOps & CI/CD
 building :
-  - <what you're working on right now>
+  - Platform where people post there problems and near by community fix them.
 ```
 
 ## `$ cat skills.txt`
